@@ -1,0 +1,2 @@
+# MEDICAL-IMAGE-SEGMENTATION-TO-CLUSTER-IMAGES-BASED-USING-UNSUPERVISED-SEMATIC-SEGMENTATION
+This project implements an unsupervised segmentation framework to identify and cluster multiple organs in CT and MRI scans. It uses self-supervised Vision Transformer features, PCA-based dimensionality reduction, and K-Means clustering to group similar regions and generate segmentation maps of anatomical structures without labeled training data
